@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "199091165635",
+    "project_id": "fastpay-c1a60",
+    "storage_bucket": "fastpay-c1a60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199091165635:android:ff4455304ac1f7fa7e4576",
+        "android_client_info": {
+          "package_name": "com.example.fast_pay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvi_UJwDnk6zJ5pgOywui3HtsD2eNc9xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199091165635:android:d73f0cc84020a1e17e4576",
+        "android_client_info": {
+          "package_name": "com.example.fastpay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvi_UJwDnk6zJ5pgOywui3HtsD2eNc9xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
